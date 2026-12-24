@@ -18,7 +18,7 @@ collections:
       - { label: 'Title', name: 'title', widget: 'string' }
       - { label: 'Summary', name: 'summary', widget: 'string' }
       - { label: 'Link', name: 'link', widget: 'string' }
-      - { label: "Platform", name: "platform", widget: 'select', options: ["web", "mobile"] }
+      - { label: "Platform", name: "platform", widget: 'select', options: ["web", "mobile", "desktop"] }
       - { label: "Image", name: "thumbnail", widget: 'image', choose_url: true }
   - name: 'experiences'
     label: 'Experience'
